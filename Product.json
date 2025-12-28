@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "price": 1999,
+      "currency": "INR",
+      "image": "🎧",
+      "category": "Audio",
+      "rating": 4.5,
+      "inStock": true
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "price": 2499,
+      "currency": "INR",
+      "image": "⌨️",
+      "category": "Accessories",
+      "rating": 4.7,
+      "inStock": true
+    },
+    {
+      "id": 3,
+      "name": "Wireless Mouse",
+      "price": 999,
+      "currency": "INR",
+      "image": "🖱️",
+      "category": "Accessories",
+      "rating": 4.3,
+      "inStock": true
+    },
+    {
+      "id": 4,
+      "name": "Smartphone",
+      "price": 14999,
+      "currency": "INR",
+      "image": "📱",
+      "category": "Mobile",
+      "rating": 4.6,
+      "inStock": false
+    }
+  ]
+}
